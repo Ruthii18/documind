@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>DocuMind API</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            display: flex;
+            justify-content: center;
+            padding-top: 80px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 40px;
+            border-radius: 12px;
+            max-width: 560px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        h1 {
+            margin-top: 0;
+        }
+
+        .status {
+            color: #4ade80;
+            font-weight: bold;
+        }
+
+        a.button {
+            display: inline-block;
+            background: #6366f1;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+
+        code {
+            background: #0f172a;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <h1>📄 DocuMind API</h1>
+        <p>Status: <span class="status">● Running</span></p>
+        <p>Ask questions about your PDF using hybrid search (BM25 + vector) and Gemini.</p>
+        <h3>Endpoints</h3>
+        <ul>
+            <li><code>POST /documents/upload</code> upload a PDF</li>
+            <li><code>GET /documents</code> list documents</li>
+            <li><code>DELETE /documents/{id}</code> delete a document</li>
+            <li><code>POST /chat/ask</code> ask a question</li>
+            <li><code>GET /health</code> health check</li>
+        </ul>
+        <a class="button" href="/docs">Open API docs</a>
+    </div>
+</body>
+
+</html>
